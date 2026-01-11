@@ -1,0 +1,16 @@
+{
+  "block.modernstructure.bitumen_block": "沥青块",
+  "block.modernstructure.white_straight_signal_bitumen_block": "直线白标沥青块",
+  "block.modernstructure.yellow_straight_signal_bitumen_block": "直线黄标沥青块",
+  "block.modernstructure.yellow_double_straight_signal_bitumen_block": "双线黄标沥青块",
+  "block.modernstructure.white_double_straight_signal_bitumen_block": "双线白标沥青块",
+  "block.modernstructure.white_corner_signal_bitumen_block": "拐角白标沥青块",
+  "block.modernstructure.yellow_corner_signal_bitumen_block": "拐角黄标沥青块",
+  "block.modernstructure.white_t_shaped_signal_bitumen_block": "T形白标沥青块",
+  "block.modernstructure.yellow_t_shaped_signal_bitumen_block": "T形黄标沥青块",
+  "block.modernstructure.white_cross_signal_bitumen_block": "交叉白标沥青块",
+  "block.modernstructure.yellow_cross_signal_bitumen_block":"交叉黄标沥青块",
+
+  "itemGroup.road_blocks": "道路方块",
+  "itemGroup.signal_note": "道路标识"
+}

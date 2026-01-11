@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "modernstructure:block/yellow_corner_signal_bitumen_block"
+    },
+    "facing=east": {
+      "model": "modernstructure:block/yellow_corner_signal_bitumen_block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "modernstructure:block/yellow_corner_signal_bitumen_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "modernstructure:block/yellow_corner_signal_bitumen_block",
+      "y": 270
+    }
+  }
+}

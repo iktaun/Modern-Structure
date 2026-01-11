@@ -1,0 +1,16 @@
+{
+  "block.modernstructure.bitumen_block": "Bitumen Block",
+  "block.modernstructure.white_straight_signal_bitumen_block": "White Straight Signal Bitumen Block",
+  "block.modernstructure.yellow_straight_signal_bitumen_block": "Yellow Straight Signal Bitumen Block",
+  "block.modernstructure.yellow_double_straight_signal_bitumen_block": "Yellow Double Straight Signal Bitumen Block",
+  "block.modernstructure.white_double_straight_signal_bitumen_block": "White Double Straight Signal Bitumen Block",
+  "block.modernstructure.white_corner_signal_bitumen_block": "White Double Straight Signal Bitumen Block",
+  "block.modernstructure.yellow_corner_signal_bitumen_block": "White Double Straight Signal Bitumen Block",
+  "block.modernstructure.white_t_shaped_signal_bitumen_block": "White T-Shaped Signal Bitumen Block",
+  "block.modernstructure.yellow_t_shaped_signal_bitumen_block": "Yellow T-Shaped Signal Bitumen Block",
+  "block.modernstructure.white_cross_signal_bitumen_block": "White Cross Signal Bitumen Block",
+  "block.modernstructure.yellow_cross_signal_bitumen_block":"YELLOW Cross Signal Bitumen Block",
+
+  "itemGroup.road_blocks": "Road Blocks",
+  "itemGroup.signal_note": "Signal Note"
+}
